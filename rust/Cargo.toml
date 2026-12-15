@@ -30,7 +30,7 @@ test-vectors = []
 # Without the `std` feature on purpose: in snow 0.10.0 it enables `ring/std`
 # and `sha2/std` unconditionally, pulling `ring` and `sha2` into the tree even
 # though the resolver below only uses the pure-Rust primitives.
-snow = { version = "=0.10.0", default-features = false, features = [
+snow = { version = "=0.10.3", default-features = false, features = [
     "default-resolver",
     "use-curve25519",
     "use-chacha20poly1305",
